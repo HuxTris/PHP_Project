@@ -1,0 +1,16 @@
+{
+  "name": "huxtris/php-project",
+  "description": "PHP practice repository for internship exercises.",
+  "type": "project",
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "scripts": {
+    "serve": "php -S localhost:8000 -t public"
+  }
+}
