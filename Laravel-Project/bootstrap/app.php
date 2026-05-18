@@ -11,7 +11,11 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        //
+        // Nếu muốn gán middleware này cho tất cả các trang web:
+        // $middleware->append(App\Http\Middleware\CheckOld::class);
+        
+        // Hoặc nếu muốn tạo tên viết tắt để gọi trong file web.php:
+        $middleware->alias(['checkold' => App\Http\Middleware\CheckOld::class]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         //
